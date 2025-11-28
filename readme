@@ -1,0 +1,12 @@
+To Build/Run:
+Open Qt Creator Project (*.pro)
+Build
+Run Debug/Release
+
+Important:
+The build will copy the "assets" directory to the build directory to 
+allow the project to be run from Qt Creator. If you run directly from
+the executable file, you will have to make sure the "assets" directory
+is in the same path as the executable. This assumes the command "cp"
+is available (native for Linux/mac, Windows needs Cygwin, etc.). QtCreator
+may report build failure if your on Windows without the "cp" command to copy.
